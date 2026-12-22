@@ -1,0 +1,16 @@
+{
+  "name": "pramana-whatsapp-bridge",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Local Linked-Device WhatsApp bridge for Pramana with strict anti-spam/no-bulk protocol",
+  "scripts": {
+    "start": "node bridge.mjs"
+  },
+  "dependencies": {
+    "@hapi/boom": "^10.0.1",
+    "@whiskeysockets/baileys": "^7.2.4",
+    "pino": "^9.6.0",
+    "qrcode": "^1.5.4"
+  }
+}

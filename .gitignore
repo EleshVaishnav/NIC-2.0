@@ -1,0 +1,15 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+node_modules/
+whatsapp_bridge/node_modules/
+data/
+dist/
+*.xlsx
+wa_auth/
+.DS_Store
+NICMac/.build/
+NICMac/.swiftpm/
