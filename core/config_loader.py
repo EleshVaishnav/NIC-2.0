@@ -31,6 +31,6 @@ def _expand_env(value: Any) -> Any:
 
 def load_config(config_path: str = "config.yaml") -> dict[str, Any]:
     """Load YAML config and resolve environment placeholders."""
-    with open(config_path, "r") as f:
+    with open(config_path, "r", encoding="utf-8") as f:
         raw = yaml.safe_load(f) or {}
     return _expand_env(raw)
